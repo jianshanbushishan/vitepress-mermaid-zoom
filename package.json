@@ -37,8 +37,12 @@
   },
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "https://github.com/jianshanbushishan/vitepress-mermaid-zoom"
   },
+  "bugs": {
+    "url": "https://github.com/jianshanbushishan/vitepress-mermaid-zoom/issues"
+  },
+  "homepage": "https://github.com/jianshanbushishan/vitepress-mermaid-zoom#readme",
   "engines": {
     "node": ">=16.0.0"
   }
